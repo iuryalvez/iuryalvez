@@ -9,15 +9,12 @@
 
 ### About me:
 
-I'm a full-stack developer and Computer Science student at the Federal University of Goiás (UFG), in Goiânia, Brazil.
-Today I work as an intern on a large-scale government system, developing backend features with Java and Spring Boot, building interfaces with React, and writing end-to-end tests with Cypress.
-For my undergraduate thesis, I built a multi-tenant system for veterinary clinics, now in production at UFG's veterinary school, with an engine that calculates diets for dogs and cats based on nutritional equations from the scientific literature.
+I'm a full-stack developer from Goiânia, Brazil, with a degree in Computer Science from the Federal University of Goiás (UFG).
 
-- 🌎 Brazilian, from Goiânia
-- 🎓 Computer Science undergraduate at [Federal University of Goiás (UFG)](https://ufg.br/)
-- 💼 Intern at the Innovation Department of Goiás' Public Security Secretaria
-- 🐾 Building software for veterinary clinics, including clinical nutrition for dogs and cats
-- 🗣️ Portuguese (native), Spanish (advanced, after an exchange semester in Argentina), English (intermediate)
+- 💼 **SICOR**: government system at the Goiás State Department of Public Security, where I worked as an intern on backend and frontend
+- 🐾 **IMPERIUM**: my undergraduate thesis, a web platform for veterinary clinics at UFG
+- 🎓 B.Sc. in Computer Science from the [Federal University of Goiás (UFG)](https://ufg.br/)
+- 🗣️ Portuguese (native), Spanish (advanced), English (basic)
 
 ### 🛠️ Technical Skills
 
