@@ -1,4 +1,6 @@
-![Header](https://capsule-render.vercel.app/api?type=slice&color=0:0f172a,100:1f3864&height=150&section=header&text=Iury%20Alves&fontSize=42&fontColor=ffffff&fontAlign=28&fontAlignY=42&desc=Full-Stack%20Developer&descSize=17&descAlign=28&descAlignY=66)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Iury+Alves;Full-Stack+Developer+%7C+Java+%E2%80%A2+C%23+%E2%80%A2+React;B.Sc.+in+Computer+Science+(UFG)" alt="Typing SVG" />
+</p>
 
 <a href="https://www.linkedin.com/in/iuryalvez/"><img alt="Iury's LinkedIn" width="22px" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" /></a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:iuryaab@gmail.com"><img alt="Iury's Email" width="24px" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" /></a>
