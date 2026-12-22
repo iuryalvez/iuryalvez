@@ -1,13 +1,4 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Iury+Alves;Full-Stack+Developer+%7C+Java+%E2%80%A2+C%23+%E2%80%A2+React;B.Sc.+in+Computer+Science+(UFG)" alt="Typing SVG" />
-</p>
-
-<a href="https://www.linkedin.com/in/iuryalvez/"><img alt="Iury's LinkedIn" width="22px" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" /></a>&nbsp;&nbsp;&nbsp;
-<a href="mailto:iuryaab@gmail.com"><img alt="Iury's Email" width="24px" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" /></a>
-
-<br/>
-
-### About me:
+### About me
 
 I'm a full-stack developer from Goiânia, Brazil, with a degree in Computer Science from the Federal University of Goiás (UFG).
 
@@ -25,3 +16,7 @@ I'm a full-stack developer from Goiânia, Brazil, with a degree in Computer Scie
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" height="20"> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" height="20"> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white" height="20">
 
 <img src="https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white" height="20"> <img src="https://img.shields.io/badge/xUnit-512BD4?style=flat&logo=dotnet&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" height="20">
+
+### 📫 Contact
+
+<a href="https://www.linkedin.com/in/iuryalvez/"><img alt="Iury's LinkedIn" width="22px" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:iuryaab@gmail.com"><img alt="Iury's Email" width="24px" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" /></a>
